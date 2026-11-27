@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F7F6F2"/>
+  <line x1="112" y1="112" x2="1088" y2="112" stroke="#E4E0D8" stroke-width="1.5"/>
+  <line x1="112" y1="518" x2="1088" y2="518" stroke="#E4E0D8" stroke-width="1.5"/>
+  <text x="112" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="500" fill="#1A1918">Atul Kayastha</text>
+  <text x="112" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#474540">Building, breaking, and quietly figuring out how systems hold together.</text>
+  <text x="112" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#6E6B63">Nepal · atulkayastha.com.np</text>
+</svg>

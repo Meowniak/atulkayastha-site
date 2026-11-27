@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f7f6f2;
+  --bg-surface: #fcfbf8;
+  --bg-subtle: #efece4;
+  --bg-beyond: #f0f1eb;
+  --text-primary: #1a1918;
+  --text-secondary: #474540;
+  --text-muted: #6e6b63;
+  --accent: #2e4d42;
+  --border-hairline: #e4e0d8;
+  --border-strong: #c8c2b6;
+  --code-bg: #1e1d1b;
+  --code-text: #e7e4dc;
+}
+
+.dark {
+  --bg-canvas: #141413;
+  --bg-surface: #1b1a18;
+  --bg-subtle: #23211e;
+  --bg-beyond: #151815;
+  --text-primary: #eae7df;
+  --text-secondary: #beb9ae;
+  --text-muted: #969186;
+  --accent: #8eb3a3;
+  --border-hairline: #292724;
+  --border-strong: #403d38;
+  --code-bg: #100f0e;
+  --code-text: #e2dfd7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .dark body {
+    letter-spacing: 0.006em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    text-wrap: balance;
+  }
+
+  pre,
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  section[id] {
+    scroll-margin-top: 72px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.quiet-link {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.quiet-link:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.canopyx-wordmark {
+  font-family: "Cambria Math", Georgia, "Times New Roman", "Palatino Linotype", serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.canopyx-wordmark sup {
+  font-size: 0.54em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  top: -0.78em;
+  margin-left: 0.05em;
+}
+
+.org-logo-mono {
+  filter: grayscale(100%) contrast(1.06);
+  opacity: 0.58;
+  mix-blend-mode: multiply;
+  transition: opacity 180ms ease;
+}
+
+.org-logo-item:hover .org-logo-mono {
+  opacity: 0.88;
+}
+
+.dark .org-logo-mono {
+  filter: grayscale(100%) invert(1) contrast(1.05) brightness(1.08);
+  opacity: 0.64;
+  mix-blend-mode: screen;
+}
+
+.dark .org-logo-item:hover .org-logo-mono {
+  opacity: 0.92;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
